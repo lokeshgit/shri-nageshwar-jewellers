@@ -3,29 +3,47 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shri Nageshwar Jewellers | श्री नागेश्वर ज्वेलर्स</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>Shri Nageshwar Jewellers | श्री नागेश्वर ज्वेलर्स – Depalpur</title>
+  <meta name="description" content="BIS hallmarked gold and pure silver jewellery in Depalpur, Madhya Pradesh. Bridal necklaces, gold bangles and silver payal." />
+  <meta name="theme-color" content="#120407" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+Devanagari:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/extra.css" />
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fae39c"/><stop offset=".5" stop-color="#d4af37"/><stop offset="1" stop-color="#9e7b18"/></linearGradient>
+      <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c9ced6"/><stop offset="1" stop-color="#8d94a0"/></linearGradient>
+      <radialGradient id="bg" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#4a1020"/><stop offset="1" stop-color="#140408"/></radialGradient>
+    </defs>
+  </svg>
 
-  <!-- Background Glitter Animation -->
   <canvas id="glitter-canvas"></canvas>
 
-  <!-- Top Navigation -->
+  <div class="deity-bar">
+    <img src="assets/images/sanwariya_seth1.jpg" alt="Shri Sanwariya Seth" width="120" height="120" style="object-position:50% 22%" />
+    <p><span class="lang-hi">।। जय श्री सांवलिया सेठ ।।</span><span class="lang-en">Jai Shri Sanwariya Seth</span></p>
+  </div>
+
   <header class="navbar">
     <div class="container nav-content">
-      <div class="brand">
-        <div class="logo-emblem">✦</div>
+      <a class="brand" href="#top">
+        <img class="logo-emblem" src="favicon.svg" alt="Shri Nageshwar Jewellers logo" width="52" height="52" />
         <div>
-          <h1 class="lang-en">SHRI NAGESHWAR JEWELLERS</h1>
-          <h1 class="lang-hi">श्री नागेश्वर ज्वेलर्स</h1>
-          <p class="tagline">
-            <span class="lang-en">Purity • Tradition • Trust</span>
-            <span class="lang-hi">शुद्धता • परंपरा • विश्वास</span>
-          </p>
+          <div class="brand-name"><span class="lang-en">SHRI NAGESHWAR JEWELLERS</span><span class="lang-hi">श्री नागेश्वर ज्वेलर्स</span></div>
+          <p class="tagline"><span class="lang-en">Purity • Tradition • Trust</span><span class="lang-hi">शुद्धता • परंपरा • विश्वास</span></p>
         </div>
-      </div>
-
+      </a>
+      <nav class="nav-links">
+        <a href="#collections"><span class="lang-en">Collections</span><span class="lang-hi">संग्रह</span></a>
+        <a href="#why"><span class="lang-en">Why Us</span><span class="lang-hi">हम क्यों</span></a>
+        <a href="#location"><span class="lang-en">Visit</span><span class="lang-hi">पता</span></a>
+      </nav>
       <div class="lang-switcher">
         <button id="btn-both" class="active" onclick="setLanguage('both')">Both / दोनों</button>
         <button id="btn-en" onclick="setLanguage('only-en')">English</button>
@@ -34,216 +52,130 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-text">
-        <span class="badge">
-          <span class="lang-en">BIS Hallmarked Gold & Pure Silver</span>
-          <span class="lang-hi">BIS हॉलमार्क सोना एवं शुद्ध चांदी</span>
-        </span>
-        <h2>
-          <span class="lang-en">Exquisite Craftsmanship for Every Celebration</span>
-          <span class="lang-hi">हर शुभ अवसर के लिए अद्वितीय कारीगरी</span>
-        </h2>
-        <p class="lang-en">
-          Discover timeless bridal necklaces, antique silver payals, and handcrafted gold ornaments in the heart of Depalpur.
-        </p>
-        <p class="lang-hi">
-          देपालपुर के केंद्र में पारंपरिक दुल्हन के हार, एंटीक चांदी की पायल और हस्तनिर्मित सोने के आभूषणों का भव्य संग्रह देखें।
-        </p>
-        <div class="hero-actions">
-          <a href="#collections" class="btn-gold">
-            <span class="lang-en">Explore Collections</span>
-            <span class="lang-hi">संग्रह देखें</span>
-          </a>
-          <a href="#location" class="btn-outline">
-            <span class="lang-en">Visit Showroom</span>
-            <span class="lang-hi">शोरूम का पता</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="hero-image-frame">
-        <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Royal Gold Necklace Showcase">
-          <defs>
-            <radialGradient id="heroBg" cx="50%" cy="45%" r="65%">
-              <stop offset="0%" stop-color="#3d0e1a" />
-              <stop offset="100%" stop-color="#140408" />
-            </radialGradient>
-            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#fae39c" />
-              <stop offset="50%" stop-color="#d4af37" />
-              <stop offset="100%" stop-color="#9e7b18" />
-            </linearGradient>
-          </defs>
-          <rect width="600" height="400" fill="url(#heroBg)" />
-          <circle cx="300" cy="190" r="135" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-dasharray="6 6" opacity="0.6" />
-          <path d="M 190 130 Q 300 290 410 130" fill="none" stroke="url(#goldGrad)" stroke-width="10" stroke-linecap="round" />
-          <path d="M 210 145 Q 300 265 390 145" fill="none" stroke="#fae39c" stroke-width="3" stroke-dasharray="4 8" />
-          <polygon points="300,215 318,242 300,275 282,242" fill="url(#goldGrad)" />
-          <circle cx="300" cy="244" r="6" fill="#7a0c1e" />
-          <circle cx="255" cy="212" r="5" fill="#fae39c" />
-          <circle cx="345" cy="212" r="5" fill="#fae39c" />
-          <text x="300" y="345" fill="#fae39c" font-family="Georgia, serif" font-size="18" text-anchor="middle" letter-spacing="3">ROYAL BRIDAL HERITAGE</text>
-        </svg>
-      </div>
-    </div>
-  </section>
-
-  <!-- Featured Photo Collections -->
-  <section id="collections" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2>
-          <span class="lang-en">Signature Collections</span>
-          <span class="lang-hi">विशेष आभूषण संग्रह</span>
-        </h2>
-        <div class="divider">❖</div>
-      </div>
-
-      <div class="gallery-grid">
-        <!-- Card 1 -->
-        <div class="card">
-          <div class="card-media">
-            <svg viewBox="0 0 400 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bridal Gold Necklace">
-              <rect width="400" height="290" fill="#21070d" />
-              <path d="M 110 85 Q 200 215 290 85" fill="none" stroke="#d4af37" stroke-width="8" stroke-linecap="round" />
-              <polygon points="200,155 215,180 200,210 185,180" fill="#fae39c" />
-              <text x="200" y="255" fill="#d4af37" font-family="Georgia, serif" font-size="15" text-anchor="middle" letter-spacing="2">22K BRIDAL NECKLACE</text>
-            </svg>
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="badge"><span class="lang-en">BIS Hallmarked Gold &amp; Pure Silver</span><span class="lang-hi">BIS हॉलमार्क सोना एवं शुद्ध चांदी</span></span>
+          <h1><span class="lang-en">Exquisite Craftsmanship for <em>Every Celebration</em></span><span class="lang-hi">हर शुभ अवसर के लिए <em>अद्वितीय कारीगरी</em></span></h1>
+          <p class="lang-en">Discover timeless bridal necklaces, antique silver payals and handcrafted gold ornaments in the heart of Depalpur.</p>
+          <p class="lang-hi">देपालपुर के केंद्र में पारंपरिक दुल्हन के हार, एंटीक चांदी की पायल और हस्तनिर्मित सोने के आभूषणों का भव्य संग्रह देखें।</p>
+          <div class="hero-actions">
+            <a href="#collections" class="btn-gold"><span class="lang-en">Explore Collections</span><span class="lang-hi">संग्रह देखें</span></a>
+            <a href="#location" class="btn-outline"><span class="lang-en">Visit Showroom</span><span class="lang-hi">शोरूम का पता</span></a>
+            <a href="https://wa.me/919169192591?text=Namaste%20Shri%20Nageshwar%20Jewellers%2C%20I%20would%20like%20to%20enquire%20about%20your%20jewellery." class="btn-wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg><span><span class="lang-en">WhatsApp Us</span><span class="lang-hi">व्हाट्सएप करें</span></span></a>
           </div>
-          <div class="card-body">
-            <h3>
-              <span class="lang-en">Royal Bridal Necklaces</span>
-              <span class="lang-hi">शाही दुल्हन नेकलेस सेट</span>
-            </h3>
-            <p class="lang-en">Intricate 22K hallmarked gold designs crafted for weddings and auspicious occasions.</p>
-            <p class="lang-hi">विवाह और मांगलिक अवसरों के लिए विशेष रूप से निर्मित 22 कैरेट हॉलमार्क गोल्ड डिज़ाइन।</p>
-          </div>
+          <ul class="stats">
+            <li><b>BIS</b><span class="lang-en">Hallmarked Gold</span><span class="lang-hi">हॉलमार्क सोना</span></li>
+            <li><b>22K</b><span class="lang-en">Bridal Jewellery</span><span class="lang-hi">ब्राइडल आभूषण</span></li>
+            <li><b>Pure</b><span class="lang-en">Silver Articles</span><span class="lang-hi">चांदी के बर्तन</span></li>
+          </ul>
         </div>
 
-        <!-- Card 2 -->
-        <div class="card">
-          <div class="card-media">
-            <svg viewBox="0 0 400 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gold Bangles">
-              <rect width="400" height="290" fill="#21070d" />
-              <ellipse cx="175" cy="140" rx="68" ry="52" fill="none" stroke="#d4af37" stroke-width="9" />
-              <ellipse cx="225" cy="145" rx="68" ry="52" fill="none" stroke="#fae39c" stroke-width="7" />
-              <text x="200" y="255" fill="#d4af37" font-family="Georgia, serif" font-size="15" text-anchor="middle" letter-spacing="2">GOLD KANGAN &amp; BANGLES</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <h3>
-              <span class="lang-en">Traditional Gold Bangles</span>
-              <span class="lang-hi">पारंपरिक सोने के कंगन</span>
-            </h3>
-            <p class="lang-en">Classic and contemporary gold kangan sets with fine filigree work.</p>
-            <p class="lang-hi">बारीक नक्काशी के साथ पारंपरिक और आधुनिक सोने के कंगन।</p>
-          </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="card">
-          <div class="card-media">
-            <svg viewBox="0 0 400 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pure Silver Ornaments">
-              <rect width="400" height="290" fill="#1e0910" />
-              <path d="M 100 135 C 145 185, 255 185, 300 135" fill="none" stroke="#e5e7eb" stroke-width="7" stroke-dasharray="10 5" />
-              <circle cx="150" cy="168" r="5" fill="#f3f4f6" />
-              <circle cx="200" cy="176" r="6" fill="#f3f4f6" />
-              <circle cx="250" cy="168" r="5" fill="#f3f4f6" />
-              <text x="200" y="255" fill="#e5e7eb" font-family="Georgia, serif" font-size="15" text-anchor="middle" letter-spacing="2">PURE SILVER PAYAL</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <h3>
-              <span class="lang-en">Pure Silver Payal & Articles</span>
-              <span class="lang-hi">शुद्ध चांदी की पायल एवं बर्तन</span>
-            </h3>
-            <p class="lang-en">Heavy bridal anklets, bichhiya, and pure silver pooja utensils.</p>
-            <p class="lang-hi">दुल्हन की भारी पायल, बिछिया और शुद्ध चांदी के पूजा के बर्तन।</p>
-          </div>
+        <div class="hero-image-frame reveal">
+          <img src="assets/images/royal_bridal_gold_jewels.jpg" alt="Royal bridal gold necklace and earrings" />
+          <div class="photo-cap">ROYAL BRIDAL HERITAGE</div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Video & Reels Showcase -->
-  <section id="reels" class="section alt-bg">
-    <div class="container">
-      <div class="section-header">
-        <h2>
-          <span class="lang-en">Showroom Reels & Videos</span>
-          <span class="lang-hi">शोरूम वीडियो और रील्स</span>
-        </h2>
-        <div class="divider">❖</div>
-      </div>
+    <div class="ribbon" aria-hidden="true"><div class="ribbon-track">
+      <span>✦ Bridal Necklaces</span><span>✦ Gold Kangan</span><span>✦ Silver Payal</span><span>✦ Bichhiya</span><span>✦ Pooja Utensils</span><span>✦ Antique Silver</span>
+      <span>✦ Bridal Necklaces</span><span>✦ Gold Kangan</span><span>✦ Silver Payal</span><span>✦ Bichhiya</span><span>✦ Pooja Utensils</span><span>✦ Antique Silver</span>
+    </div></div>
 
-      <div class="video-grid">
-        <!-- Video Slot 1 -->
-        <div class="card video-card">
-          <div class="card-media">
-            <video controls muted loop playsinline>
-              <source src="reel1.mp4" type="video/mp4" />
-              Your browser does not support HTML5 video. Place reel1.mp4 in the same folder.
-            </video>
-          </div>
-          <div class="card-body">
-            <h3>
-              <span class="lang-en">New Bridal Arrival Showcase</span>
-              <span class="lang-hi">नया ब्राइडल कलेक्शन झलक</span>
-            </h3>
-            <p class="lang-en">Place your downloaded Instagram reel as <strong>reel1.mp4</strong> in the project folder to play here.</p>
-            <p class="lang-hi">यहां वीडियो चलाने के लिए अपनी इंस्टाग्राम रील को <strong>reel1.mp4</strong> नाम से सेव करें।</p>
-          </div>
+    <section id="collections" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2><span class="lang-en">Signature Collections</span><span class="lang-hi">विशेष आभूषण संग्रह</span></h2>
+          <div class="divider"><i></i>❖<i></i></div>
         </div>
-
-        <!-- Video Slot 2 -->
-        <div class="card video-card">
-          <div class="card-media">
-            <video controls muted loop playsinline>
-              <source src="reel2.mp4" type="video/mp4" />
-              Your browser does not support HTML5 video. Place reel2.mp4 in the same folder.
-            </video>
-          </div>
-          <div class="card-body">
-            <h3>
-              <span class="lang-en">Antique Silver Craftsmanship</span>
-              <span class="lang-hi">एंटीक चांदी की कारीगरी</span>
-            </h3>
-            <p class="lang-en">Place your downloaded Instagram reel as <strong>reel2.mp4</strong> in the project folder to play here.</p>
-            <p class="lang-hi">यहां वीडियो चलाने के लिए अपनी इंस्टाग्राम रील को <strong>reel2.mp4</strong> नाम से सेव करें।</p>
-          </div>
+        <div class="gallery-grid">
+          <article class="card reveal">
+            <div class="card-media"><img src="assets/images/royal_bridal_gold_jewels.jpg" alt="Royal Bridal Necklaces" style="object-position:50% 85%" loading="lazy" /></div>
+            <div class="card-body"><h3><span class="lang-en">Royal Bridal Necklaces</span><span class="lang-hi">शाही दुल्हन नेकलेस सेट</span></h3>
+              <p class="lang-en">Intricate 22K hallmarked gold designs crafted for weddings and auspicious occasions.</p>
+              <p class="lang-hi">विवाह और मांगलिक अवसरों के लिए विशेष रूप से निर्मित 22 कैरेट हॉलमार्क गोल्ड डिज़ाइन।</p></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-media"><img src="assets/images/silver_payal_anklets.webp" alt="Pure Silver Payal" style="object-position:50% 50%" loading="lazy" /></div>
+            <div class="card-body"><h3><span class="lang-en">Pure Silver Payal</span><span class="lang-hi">शुद्ध चांदी की पायल</span></h3>
+              <p class="lang-en">Heavy bridal anklets with delicate jali work, ghungroo and coloured stones.</p>
+              <p class="lang-hi">जालीदार काम, घुंघरू और रंगीन नगों वाली दुल्हन की भारी पायल।</p></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-media"><img src="assets/images/silver_articles_gifts.webp" alt="Silver Poojan Samagri" style="object-position:50% 50%" loading="lazy" /></div>
+            <div class="card-body"><h3><span class="lang-en">Silver Poojan Samagri</span><span class="lang-hi">चांदी पूजन सामग्री</span></h3>
+              <p class="lang-en">Silver thali, diyas, murtis, glasses and gift articles for every festival.</p>
+              <p class="lang-hi">हर त्योहार के लिए चांदी की थाली, दीपक, मूर्तियाँ, गिलास और उपहार।</p></div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Address & Contact Footer -->
+    <section id="showcase" class="section">
+      <div class="container showcase-grid">
+        <figure class="showcase-frame reveal"><img src="assets/images/showcase.png" alt="Featured jewellery from Shri Nageshwar Jewellers" loading="lazy" onerror="this.closest('section').style.display='none'" /></figure>
+        <div class="showcase-text reveal">
+          <span class="badge"><span class="lang-en">Featured Showcase</span><span class="lang-hi">विशेष झलक</span></span>
+          <h2><span class="lang-en">Crafted to be <em>Cherished</em></span><span class="lang-hi">सहेजने योग्य <em>कारीगरी</em></span></h2>
+          <p class="lang-en">Message us on WhatsApp to ask about designs, availability and today's rates.</p>
+          <p class="lang-hi">डिज़ाइन, उपलब्धता और आज के भाव जानने के लिए हमें व्हाट्सएप करें।</p>
+          <a href="https://wa.me/919169192591?text=Namaste%20Shri%20Nageshwar%20Jewellers%2C%20I%20would%20like%20to%20enquire%20about%20your%20jewellery." class="btn-wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg><span><span class="lang-en">Chat: +91 91691-92591</span><span class="lang-hi">चैट: +91 91691-92591</span></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="section alt-bg">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2><span class="lang-en">The Nageshwar Promise</span><span class="lang-hi">नागेश्वर का वादा</span></h2>
+          <div class="divider"><i></i>❖<i></i></div>
+        </div>
+        <div class="promise-grid">
+          <div class="promise reveal"><div class="ico">✦</div><h3><span class="lang-en">Purity</span><span class="lang-hi">शुद्धता</span></h3>
+            <p class="lang-en">BIS hallmarked gold, so you know exactly what you are buying.</p><p class="lang-hi">BIS हॉलमार्क सोना, ताकि आप जानें कि आप क्या खरीद रहे हैं।</p></div>
+          <div class="promise reveal"><div class="ico">❖</div><h3><span class="lang-en">Tradition</span><span class="lang-hi">परंपरा</span></h3>
+            <p class="lang-en">Handcrafted designs rooted in classic bridal heritage.</p><p class="lang-hi">पारंपरिक दुल्हन विरासत पर आधारित हस्तनिर्मित डिज़ाइन।</p></div>
+          <div class="promise reveal"><div class="ico">✧</div><h3><span class="lang-en">Trust</span><span class="lang-hi">विश्वास</span></h3>
+            <p class="lang-en">Personal service for families across Depalpur.</p><p class="lang-hi">देपालपुर के परिवारों के लिए व्यक्तिगत सेवा।</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reels" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2><span class="lang-en">Showroom Reels &amp; Videos</span><span class="lang-hi">शोरूम वीडियो और रील्स</span></h2>
+          <div class="divider"><i></i>❖<i></i></div>
+        </div>
+        <div class="insta-card reveal">
+          <div class="insta-ico">▶</div>
+          <p class="lang-en">Watch our latest videos, new arrivals and showroom stories on Instagram.</p>
+          <p class="lang-hi">हमारे नए वीडियो, नए कलेक्शन और शोरूम स्टोरीज़ इंस्टाग्राम पर देखें।</p>
+          <a class="btn-insta" href="https://www.instagram.com/stories/highlights/18107845660625640/" target="_blank" rel="noopener"><span class="lang-en">Watch on Instagram</span><span class="lang-hi">इंस्टाग्राम पर देखें</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer id="location" class="footer">
     <div class="container">
-      <div class="address-card">
-        <h2>
-          <span class="lang-en">Visit Our Showroom</span>
-          <span class="lang-hi">हमारे शोरूम पर पधारें</span>
-        </h2>
-
-        <div class="address-details">
-          <p class="lang-en">
-            <strong>Address:</strong> Pataudi Complex, Lohar Patti, Chaman Chauraha, Depalpur, Madhya Pradesh 453115
-          </p>
-          <p class="lang-hi">
-            <strong>पता:</strong> पटौदी कॉम्प्लेक्स, लोहार पट्टी, चमन चौराहा, देपालपुर, मध्य प्रदेश 453115
-          </p>
-        </div>
+      <div class="address-card reveal">
+        <div class="pin">📍</div>
+        <h2><span class="lang-en">Visit Our Showroom</span><span class="lang-hi">हमारे शोरूम पर पधारें</span></h2>
+        <p class="lang-en"><strong>Address:</strong> Pataudi Complex, Lohar Patti, Chaman Chauraha, Depalpur, Madhya Pradesh 453115</p>
+        <p class="lang-hi"><strong>पता:</strong> पटौदी कॉम्प्लेक्स, लोहार पट्टी, चमन चौराहा, देपालपुर, मध्य प्रदेश 453115</p>
+        <p class="phone"><span class="lang-en">WhatsApp / Call:</span><span class="lang-hi">व्हाट्सएप / कॉल:</span> <a href="tel:+919169192591">+91 91691-92591</a></p>
+        <div class="footer-actions"><a class="btn-wa" target="_blank" rel="noopener" href="https://wa.me/919169192591?text=Namaste%20Shri%20Nageshwar%20Jewellers%2C%20I%20would%20like%20to%20enquire%20about%20your%20jewellery."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg><span><span class="lang-en">WhatsApp</span><span class="lang-hi">व्हाट्सएप</span></span></a>
+        <a class="btn-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shri+Nageshwar+Jewellers+Pataudi+Complex+Chaman+Chauraha+Depalpur+453115"><span class="lang-en">Get Directions</span><span class="lang-hi">रास्ता देखें</span></a></div>
       </div>
-
-      <p class="copyright">
-        © 2026 Shri Nageshwar Jewellers (श्री नागेश्वर ज्वेलर्स) • Depalpur, M.P.
-      </p>
+      <p class="copyright">© 2026 Shri Nageshwar Jewellers (श्री नागेश्वर ज्वेलर्स) • Depalpur, M.P.</p>
     </div>
   </footer>
 
-  <script src="app.js"></script>
+  <a class="wa-float" href="https://wa.me/919169192591?text=Namaste%20Shri%20Nageshwar%20Jewellers%2C%20I%20would%20like%20to%20enquire%20about%20your%20jewellery." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg><span class="wa-label"><span class="lang-en">Chat on WhatsApp</span><span class="lang-hi">व्हाट्सएप चैट</span></span></a>
+
+  <script src="js/app.js"></script>
 </body>
 </html>

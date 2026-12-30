@@ -1,0 +1,41 @@
+/* Logo, WhatsApp buttons, showcase */
+.logo-emblem{width:52px;height:52px;border-radius:50%;background:none;box-shadow:0 0 18px rgba(212,175,55,.5);object-fit:cover}
+.btn-wa{display:inline-flex;align-items:center;gap:10px;padding:11px 24px;border-radius:999px;font-weight:700;color:#fff;background:linear-gradient(135deg,#25d366,#128c7e);box-shadow:0 6px 22px rgba(37,211,102,.35);transition:.3s;text-align:left}
+.btn-wa svg{width:26px;height:26px;flex:none}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(37,211,102,.55)}
+.btn-wa .lang-hi{font-size:.85em}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:10px;padding:12px 20px 12px 14px;border-radius:999px;color:#fff;font-weight:700;background:linear-gradient(135deg,#25d366,#128c7e);box-shadow:0 8px 26px rgba(0,0,0,.5),0 0 0 2px rgba(250,227,156,.6);transition:transform .3s}
+.wa-float svg{width:32px;height:32px;flex:none}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid #25d366;animation:wapulse 2s ease-out infinite;pointer-events:none}
+.wa-float:hover{transform:scale(1.06)}
+@keyframes wapulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+.showcase-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.showcase-frame{position:relative;max-width:380px;margin:0 auto;border:2px solid var(--gold);border-radius:20px;padding:10px;background:var(--card-bg);box-shadow:0 20px 60px rgba(0,0,0,.65),0 0 40px rgba(212,175,55,.18)}
+.showcase-frame::before{content:"";position:absolute;inset:-12px;border:1px solid rgba(212,175,55,.35);border-radius:28px;pointer-events:none}
+.showcase-frame img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;border-radius:12px}
+.showcase-text h2{font-family:var(--font-display);font-size:2.1rem;line-height:1.25;margin-bottom:16px}
+.showcase-text h2 em{font-style:normal;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.showcase-text p{color:var(--text-muted);font-size:1.2rem;margin-bottom:12px}
+.showcase-text .btn-wa{margin-top:14px}
+.phone{font-size:1.3rem;margin:6px 0}
+.phone a{color:var(--gold-bright);font-family:var(--font-display);letter-spacing:1px}
+.footer-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.address-card .footer-actions .btn-gold{margin-top:0}
+@media (max-width:860px){.showcase-grid{grid-template-columns:1fr;gap:36px}.wa-label{display:none}.wa-float{padding:12px}}
+@media (prefers-reduced-motion:reduce){.wa-float::after{animation:none}}
+
+/* Deity banner, photos, Instagram */
+.deity-bar{position:relative;z-index:25;text-align:center;padding:14px 0 10px;background:linear-gradient(180deg,#000,rgba(18,4,7,.95));border-bottom:1px solid rgba(212,175,55,.35)}
+.deity-bar img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);box-shadow:0 0 0 5px rgba(212,175,55,.2),0 0 34px rgba(212,175,55,.45)}
+.deity-bar p{margin-top:8px;color:var(--gold-bright);font-family:var(--font-display);letter-spacing:2px;font-size:1rem;line-height:1.4}
+.deity-bar .lang-en{font-size:.8rem;letter-spacing:3px;text-transform:uppercase;opacity:.8}
+.hero-image-frame img{display:block;width:100%;height:auto;max-height:540px;object-fit:cover;object-position:50% 60%;border-radius:12px}
+.photo-cap{position:absolute;left:10px;right:10px;bottom:10px;padding:26px 10px 12px;text-align:center;border-radius:0 0 12px 12px;background:linear-gradient(transparent,rgba(18,4,7,.9));color:var(--gold-bright);font-family:var(--font-display);letter-spacing:5px;font-size:.9rem}
+.card-media img{width:100%;height:270px;object-fit:cover;display:block;transition:transform .6s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-media{overflow:hidden}
+.insta-card{max-width:760px;margin:0 auto;text-align:center;padding:40px 26px;border:1px solid var(--gold);border-radius:18px;background:var(--card-bg)}
+.insta-ico{width:64px;height:64px;margin:0 auto 14px;display:grid;place-items:center;border-radius:50%;color:#fff;font-size:1.5rem;background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)}
+.insta-card p{color:var(--text-muted);font-size:1.2rem;margin-bottom:8px}
+.btn-insta{display:inline-block;margin-top:14px;padding:12px 30px;border-radius:999px;font-weight:700;color:#fff;background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);box-shadow:0 6px 22px rgba(220,39,67,.35);transition:.3s}
+.btn-insta:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(220,39,67,.55)}
