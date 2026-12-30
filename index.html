@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Nageshwar Jewellers | श्री नागेश्वर ज्वेलर्स</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Glitter Animation -->
+  <canvas id="glitter-canvas"></canvas>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="brand">
+        <div class="logo-emblem">✦</div>
+        <div>
+          <h1 class="lang-en">SHRI NAGESHWAR JEWELLERS</h1>
+          <h1 class="lang-hi">श्री नागेश्वर ज्वेलर्स</h1>
+          <p class="tagline">
+            <span class="lang-en">Purity • Tradition • Trust</span>
+            <span class="lang-hi">शुद्धता • परंपरा • विश्वास</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="lang-switcher">
+        <button id="btn-both" class="active" onclick="setLanguage('both')">Both / दोनों</button>
+        <button id="btn-en" onclick="setLanguage('only-en')">English</button>
+        <button id="btn-hi" onclick="setLanguage('only-hi')">हिंदी</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">
+          <span class="lang-en">BIS Hallmarked Gold & Pure Silver</span>
+          <span class="lang-hi">BIS हॉलमार्क सोना एवं शुद्ध चांदी</span>
+        </span>
+        <h2>
+          <span class="lang-en">Exquisite Craftsmanship for Every Celebration</span>
+          <span class="lang-hi">हर शुभ अवसर के लिए अद्वितीय कारीगरी</span>
+        </h2>
+        <p class="lang-en">
+          Discover timeless bridal necklaces, antique silver payals, and handcrafted gold ornaments in the heart of Depalpur.
+        </p>
+        <p class="lang-hi">
+          देपालपुर के केंद्र में पारंपरिक दुल्हन के हार, एंटीक चांदी की पायल और हस्तनिर्मित सोने के आभूषणों का भव्य संग्रह देखें।
+        </p>
+        <div class="hero-actions">
+          <a href="#collections" class="btn-gold">
+            <span class="lang-en">Explore Collections</span>
+            <span class="lang-hi">संग्रह देखें</span>
+          </a>
+          <a href="#location" class="btn-outline">
+            <span class="lang-en">Visit Showroom</span>
+            <span class="lang-hi">शोरूम का पता</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-frame">
+        <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Royal Gold Necklace Showcase">
+          <defs>
+            <radialGradient id="heroBg" cx="50%" cy="45%" r="65%">
+              <stop offset="0%" stop-color="#3d0e1a" />
+              <stop offset="100%" stop-color="#140408" />
+            </radialGradient>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fae39c" />
+              <stop offset="50%" stop-color="#d4af37" />
+              <stop offset="100%" stop-color="#9e7b18" />
+            </linearGradient>
+          </defs>
+          <rect width="600" height="400" fill="url(#heroBg)" />
+          <circle cx="300" cy="190" r="135" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-dasharray="6 6" opacity="0.6" />
+          <path d="M 190 130 Q 300 290 410 130" fill="none" stroke="url(#goldGrad)" stroke-width="10" stroke-linecap="round" />
+          <path d="M 210 145 Q 300 265 390 145" fill="none" stroke="#fae39c" stroke-width="3" stroke-dasharray="4 8" />
+          <polygon points="300,215 318,242 300,275 282,242" fill="url(#goldGrad)" />
+          <circle cx="300" cy="244" r="6" fill="#7a0c1e" />
+          <circle cx="255" cy="212" r="5" fill="#fae39c" />
+          <circle cx="345" cy="212" r="5" fill="#fae39c" />
+          <text x="300" y="345" fill="#fae39c" font-family="Georgia, serif" font-size="18" text-anchor="middle" letter-spacing="3">ROYAL BRIDAL HERITAGE</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Photo Collections -->
+  <section id="collections" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>
+          <span class="lang-en">Signature Collections</span>
+          <span class="lang-hi">विशेष आभूषण संग्रह</span>
+        </h2>
+        <div class="divider">❖</div>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Card 1 -->
+        <div class="card">
+          <div class="card-media">
+            <svg viewBox="0 0 400 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bridal Gold Necklace">
+              <rect width="400" height="290" fill="#21070d" />
+              <path d="M 110 85 Q 200 215 290 85" fill="none" stroke="#d4af37" stroke-width="8" stroke-linecap="round" />
+              <polygon points="200,155 215,180 200,210 185,180" fill="#fae39c" />
+              <text x="200" y="255" fill="#d4af37" font-family="Georgia, serif" font-size="15" text-anchor="middle" letter-spacing="2">22K BRIDAL NECKLACE</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3>
+              <span class="lang-en">Royal Bridal Necklaces</span>
+              <span class="lang-hi">शाही दुल्हन नेकलेस सेट</span>
+            </h3>
+            <p class="lang-en">Intricate 22K hallmarked gold designs crafted for weddings and auspicious occasions.</p>
+            <p class="lang-hi">विवाह और मांगलिक अवसरों के लिए विशेष रूप से निर्मित 22 कैरेट हॉलमार्क गोल्ड डिज़ाइन।</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+          <div class="card-media">
+            <svg viewBox="0 0 400 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gold Bangles">
+              <rect width="400" height="290" fill="#21070d" />
+              <ellipse cx="175" cy="140" rx="68" ry="52" fill="none" stroke="#d4af37" stroke-width="9" />
+              <ellipse cx="225" cy="145" rx="68" ry="52" fill="none" stroke="#fae39c" stroke-width="7" />
+              <text x="200" y="255" fill="#d4af37" font-family="Georgia, serif" font-size="15" text-anchor="middle" letter-spacing="2">GOLD KANGAN &amp; BANGLES</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3>
+              <span class="lang-en">Traditional Gold Bangles</span>
+              <span class="lang-hi">पारंपरिक सोने के कंगन</span>
+            </h3>
+            <p class="lang-en">Classic and contemporary gold kangan sets with fine filigree work.</p>
+            <p class="lang-hi">बारीक नक्काशी के साथ पारंपरिक और आधुनिक सोने के कंगन।</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+          <div class="card-media">
+            <svg viewBox="0 0 400 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pure Silver Ornaments">
+              <rect width="400" height="290" fill="#1e0910" />
+              <path d="M 100 135 C 145 185, 255 185, 300 135" fill="none" stroke="#e5e7eb" stroke-width="7" stroke-dasharray="10 5" />
+              <circle cx="150" cy="168" r="5" fill="#f3f4f6" />
+              <circle cx="200" cy="176" r="6" fill="#f3f4f6" />
+              <circle cx="250" cy="168" r="5" fill="#f3f4f6" />
+              <text x="200" y="255" fill="#e5e7eb" font-family="Georgia, serif" font-size="15" text-anchor="middle" letter-spacing="2">PURE SILVER PAYAL</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3>
+              <span class="lang-en">Pure Silver Payal & Articles</span>
+              <span class="lang-hi">शुद्ध चांदी की पायल एवं बर्तन</span>
+            </h3>
+            <p class="lang-en">Heavy bridal anklets, bichhiya, and pure silver pooja utensils.</p>
+            <p class="lang-hi">दुल्हन की भारी पायल, बिछिया और शुद्ध चांदी के पूजा के बर्तन।</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video & Reels Showcase -->
+  <section id="reels" class="section alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <h2>
+          <span class="lang-en">Showroom Reels & Videos</span>
+          <span class="lang-hi">शोरूम वीडियो और रील्स</span>
+        </h2>
+        <div class="divider">❖</div>
+      </div>
+
+      <div class="video-grid">
+        <!-- Video Slot 1 -->
+        <div class="card video-card">
+          <div class="card-media">
+            <video controls muted loop playsinline>
+              <source src="reel1.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video. Place reel1.mp4 in the same folder.
+            </video>
+          </div>
+          <div class="card-body">
+            <h3>
+              <span class="lang-en">New Bridal Arrival Showcase</span>
+              <span class="lang-hi">नया ब्राइडल कलेक्शन झलक</span>
+            </h3>
+            <p class="lang-en">Place your downloaded Instagram reel as <strong>reel1.mp4</strong> in the project folder to play here.</p>
+            <p class="lang-hi">यहां वीडियो चलाने के लिए अपनी इंस्टाग्राम रील को <strong>reel1.mp4</strong> नाम से सेव करें।</p>
+          </div>
+        </div>
+
+        <!-- Video Slot 2 -->
+        <div class="card video-card">
+          <div class="card-media">
+            <video controls muted loop playsinline>
+              <source src="reel2.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video. Place reel2.mp4 in the same folder.
+            </video>
+          </div>
+          <div class="card-body">
+            <h3>
+              <span class="lang-en">Antique Silver Craftsmanship</span>
+              <span class="lang-hi">एंटीक चांदी की कारीगरी</span>
+            </h3>
+            <p class="lang-en">Place your downloaded Instagram reel as <strong>reel2.mp4</strong> in the project folder to play here.</p>
+            <p class="lang-hi">यहां वीडियो चलाने के लिए अपनी इंस्टाग्राम रील को <strong>reel2.mp4</strong> नाम से सेव करें।</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Address & Contact Footer -->
+  <footer id="location" class="footer">
+    <div class="container">
+      <div class="address-card">
+        <h2>
+          <span class="lang-en">Visit Our Showroom</span>
+          <span class="lang-hi">हमारे शोरूम पर पधारें</span>
+        </h2>
+
+        <div class="address-details">
+          <p class="lang-en">
+            <strong>Address:</strong> Pataudi Complex, Lohar Patti, Chaman Chauraha, Depalpur, Madhya Pradesh 453115
+          </p>
+          <p class="lang-hi">
+            <strong>पता:</strong> पटौदी कॉम्प्लेक्स, लोहार पट्टी, चमन चौराहा, देपालपुर, मध्य प्रदेश 453115
+          </p>
+        </div>
+      </div>
+
+      <p class="copyright">
+        © 2026 Shri Nageshwar Jewellers (श्री नागेश्वर ज्वेलर्स) • Depalpur, M.P.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

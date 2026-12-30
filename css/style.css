@@ -1,0 +1,329 @@
+/* Luxury Royal Jewellery Theme - Self-Contained Typography & Styles */
+:root {
+  --bg-deep: #120407;
+  --bg-wine: #290911;
+  --card-bg: rgba(32, 8, 14, 0.88);
+  --gold: #d4af37;
+  --gold-bright: #fae39c;
+  --text-cream: #fdf6e7;
+  --text-muted: #dfcaa0;
+  --font-display: 'Cinzel', 'Palatino Linotype', 'Book Antiqua', Palatino, 'Nirmala UI', 'Mangal', Georgia, serif;
+  --font-body: 'Cormorant Garamond', Georgia, 'Times New Roman', 'Nirmala UI', 'Mangal', serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at top center, var(--bg-wine), var(--bg-deep) 75%);
+  color: var(--text-cream);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.65;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Glitter Canvas */
+#glitter-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Language Toggle Visibility */
+body.only-en .lang-hi { display: none !important; }
+body.only-hi .lang-en { display: none !important; }
+
+/* Header */
+.navbar {
+  background: rgba(18, 4, 7, 0.92);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(8px);
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo-emblem {
+  font-size: 1.9rem;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.brand h1 {
+  font-family: var(--font-display);
+  color: var(--gold);
+  font-size: 1.35rem;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  font-size: 0.95rem;
+  color: var(--gold-bright);
+}
+
+.lang-switcher button {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold-bright);
+  padding: 7px 14px;
+  margin-left: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+}
+
+.lang-switcher button.active,
+.lang-switcher button:hover {
+  background: var(--gold);
+  color: var(--bg-deep);
+  font-weight: 700;
+}
+
+/* Hero Section */
+.hero {
+  padding: 65px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.badge {
+  display: inline-block;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  background: rgba(212, 175, 55, 0.12);
+  color: var(--gold-bright);
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.hero-text h2 {
+  font-family: var(--font-display);
+  font-size: 2.35rem;
+  line-height: 1.25;
+  color: var(--gold-bright);
+  margin-bottom: 16px;
+}
+
+.hero-text p {
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  font-size: 1.15rem;
+}
+
+.hero-actions {
+  margin-top: 26px;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-gold,
+.btn-outline {
+  text-decoration: none;
+  padding: 11px 24px;
+  border-radius: 6px;
+  font-weight: 700;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold), var(--gold-bright));
+  color: var(--bg-deep);
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+}
+
+.btn-outline {
+  border: 1px solid var(--gold);
+  color: var(--gold-bright);
+}
+
+.btn-outline:hover {
+  background: rgba(212, 175, 55, 0.15);
+}
+
+.hero-image-frame {
+  border: 2px solid var(--gold);
+  border-radius: 16px;
+  padding: 10px;
+  background: var(--card-bg);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+.hero-image-frame svg {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+/* Sections & Cards */
+.section {
+  padding: 60px 0;
+}
+
+.alt-bg {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-family: var(--font-display);
+  color: var(--gold);
+  font-size: 2rem;
+}
+
+.divider {
+  color: var(--gold-bright);
+  font-size: 1.2rem;
+  margin-top: 6px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+}
+
+.card-media svg,
+.card-media video {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  display: block;
+  background: #160408;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body h3 {
+  font-family: var(--font-display);
+  color: var(--gold-bright);
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+/* Footer & Address */
+.footer {
+  padding: 60px 0 30px;
+  border-top: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.address-card {
+  background: var(--card-bg);
+  border: 1px solid var(--gold);
+  border-radius: 14px;
+  padding: 35px 25px;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+.address-card h2 {
+  font-family: var(--font-display);
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+
+.address-details p {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.copyright {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-text h2 {
+    font-size: 1.95rem;
+  }
+}
